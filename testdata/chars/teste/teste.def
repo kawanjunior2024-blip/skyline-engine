@@ -1,0 +1,12 @@
+; Personagem de teste — fixture só para os parsers, não é um personagem de jogo.
+[Info]
+name = "Teste"
+displayname = "Personagem de Teste"
+author = "SKYLINE GAMES STUDIOS"
+
+[Files]
+cmd = teste.cmd
+cns = teste.cns
+sprite = teste.sff   ; propositalmente ausente: testa o aviso
+anim = teste.air
+sound = teste.snd    ; propositalmente ausente

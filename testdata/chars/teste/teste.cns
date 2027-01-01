@@ -1,0 +1,4 @@
+; fixture de texto — o interpretador de .cns ainda não existe
+[Data]
+life = 1000
+power = 3000

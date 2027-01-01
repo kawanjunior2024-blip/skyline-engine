@@ -1,0 +1,17 @@
+name: go-test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+      - run: go vet ./...
+      - run: go test ./...
+      - run: go build -o skyline ./cmd/skyline
+      - run: ./skyline inspect testdata/chars/teste
